@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.1.1
+Date: 06. 12. 2026
+  Changes:
+    - New thumbnail.
+    - Shorter in-game descriptions for the mini shield projector and its technology.
+---------------------------------------------------------------------------------------------------
 Version: 0.1.0
 Date: 06. 12. 2026
   Features:
