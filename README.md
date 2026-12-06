@@ -1,12 +1,21 @@
 # Mini Shield Projector
 
-A 2×2 shield projector for [Space Exploration](https://mods.factorio.com/mod/space-exploration), built on Earendel's
-[Shield Projector](https://mods.factorio.com/mod/shield-projector).
+A mini shield projector is a 2×2 version of Earendel's [Shield Projector](https://mods.factorio.com/mod/shield-projector).
+Where the original emits a wide arc of shield some way ahead of itself, the mini emits a single small shield close to
+itself. It needs Shield Projector and [Space Exploration](https://mods.factorio.com/mod/space-exploration).
 
-It projects one small shield close to itself, so shields can follow a ship's hull, turn corners and be layered.
+Because the shield is small and close, it can be fitted to a ship. A row of minis, one every 4 tiles, makes a
+continuous wall. A mini facing diagonally in a corner joins the walls either side of it, and a second row behind the
+first adds a second layer.
 
-- Unlocked by its own deep space technology, after the shield projector and the naquium tessaract.
-- Costs a regular shield projector's ingredients plus 1 naquium tessaract.
-- Works like the regular projector: rotate it before placing, and the toggle key turns its shield off and on.
+In every other way it behaves like the original. The more damage the shield takes, the more energy it draws, and it
+can be disabled with the same hotkey, the default key is "R", or by cutting its power.
 
-Requires Space Exploration and Shield Projector.
+A badly damaged mini can draw as much power as a full-size projector, so a wall of them under heavy fire needs a
+strong power supply.
+
+Mini shield projectors are a deep space technology, researched after the shield projector and the naquium tessaract.
+One costs a shield projector's ingredients plus a naquium tessaract.
+
+Like the original, they are not designed to be used in the thousands. Very large numbers will reduce your game's
+performance.
