@@ -1,0 +1,14 @@
+{
+  "name": "mini-shield-projector",
+  "version": "0.1.0",
+  "title": "Mini Shield Projector",
+  "author": "LockeWatts",
+  "homepage": "https://github.com/LockeWatts/mini-shield-projector",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.23",
+    "space-exploration >= 0.7.64",
+    "shield-projector >= 0.3.0"
+  ],
+  "description": "A 2x2 shield projector for Space Exploration. It projects a single shield segment close to itself, so shields can follow a hull, turn corners and be layered. A deep space technology, built from a shield projector's parts and a naquium tessaract."
+}

@@ -1,0 +1,8 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 06. 12. 2026
+  Features:
+    - Mini shield projector: a 2x2 shield projector that projects one shield segment, 5 tiles wide, 4 tiles in front of itself.
+    - 500 health, 30 MJ energy buffer, 200 kW drain and 200 MW maximum input. The shield segment has 5,000 health and follows the regular projector's rules.
+    - Unlocked by its own technology after the shield projector and the naquium tessaract, with energy 4, material 4, astronomic 4 and deep space 2 science.
+    - Costs a regular shield projector's ingredients plus 1 naquium tessaract.
